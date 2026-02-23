@@ -1,0 +1,11 @@
+# Binaries
+portago
+portago.exe
+*.app
+
+# Output
+portago_result.json
+
+# IDEs
+.vscode/
+.idea/
